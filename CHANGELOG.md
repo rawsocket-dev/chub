@@ -2,6 +2,23 @@
 
 All notable changes to CHUB are documented here. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.30.0](https://github.com/chodeus/chub/compare/v2.29.0...v2.30.0) (2026-06-07)
+
+
+### Features
+
+* **renameinatorr:** add refresh-before-rename; fix inert ignore tag ([ffd4d4d](https://github.com/chodeus/chub/commit/ffd4d4dbf204e9b4a3a8f89bcb63d2b771a9b7fb))
+
+
+### Bug Fixes
+
+* **asset,border:** clear CodeQL alerts (dead code + empty-except comment) ([212124d](https://github.com/chodeus/chub/commit/212124dfdc971bd52ef6a83ec9ae153e64612085))
+* **auth:** log request path on unauthorized 401s ([37051e9](https://github.com/chodeus/chub/commit/37051e9a1120bc278ea6e0e4a50312f0aa427c1c))
+* **deps:** update all non-major dependencies ([#225](https://github.com/chodeus/chub/issues/225)) ([71865f0](https://github.com/chodeus/chub/commit/71865f07d3a8d1a7b3be03b3a19ae1bc5549521e))
+* **deps:** update all non-major dependencies ([#227](https://github.com/chodeus/chub/issues/227)) ([c9e707b](https://github.com/chodeus/chub/commit/c9e707b918f0400fd9e3cb3743b91b22ff272e7c))
+* **plex:** year-disambiguate title matches to prevent wrong-year uploads ([5a97d85](https://github.com/chodeus/chub/commit/5a97d851c109fc0c321175bc31df0250cf72dc1a))
+* **plex:** year-disambiguate title matches; log 401 request path ([6946ebd](https://github.com/chodeus/chub/commit/6946ebdafa0c8e3404963cfe7fcac2a129639aff))
+
 ## [2.29.0](https://github.com/chodeus/chub/compare/v2.28.0...v2.29.0) (2026-06-04)
 
 
